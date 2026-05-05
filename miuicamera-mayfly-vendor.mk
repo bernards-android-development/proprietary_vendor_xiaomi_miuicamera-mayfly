@@ -3,7 +3,7 @@
 #
 
 PRODUCT_SOONG_NAMESPACES += \
-    vendor/xiaomi/miuicamera-cupid
+    vendor/xiaomi/miuicamera-mayfly
 
 PRODUCT_PACKAGES += \
     libcamera_algoup_jni.xiaomi \

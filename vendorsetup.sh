@@ -14,5 +14,5 @@
 # limitations under the License.
 #
 
-source vendor/avium/build/envsetup.sh
-merge_file_parts vendor/xiaomi/miuicamera-cupid/proprietary/system/priv-app/MiuiCamera/MiuiCamera.apk
+source vendor/custom/build/envsetup.sh
+merge_file_parts vendor/xiaomi/miuicamera-mayfly/proprietary/system/priv-app/MiuiCamera/MiuiCamera.apk
