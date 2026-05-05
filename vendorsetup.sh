@@ -14,5 +14,5 @@
 # limitations under the License.
 #
 
-source vendor/custom/build/envsetup.sh
-merge_file_parts vendor/xiaomi/miuicamera-mayfly/proprietary/system/priv-app/MiuiCamera/MiuiCamera.apk
+CAM_PATH="vendor/xiaomi/miuicamera-mayfly/proprietary/system/priv-app/MiuiCamera"
+cat ${CAM_PATH}/MiuiCamera.apk.*.part > ${CAM_PATH}/MiuiCamera.apk
